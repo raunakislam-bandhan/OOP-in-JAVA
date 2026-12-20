@@ -1,0 +1,4 @@
+DONOR|101|hjgcjh|65423|dhaka|Cash (BDT)|5000.0|N/A|0.0|N/A
+DONOR|102|jhcvkj|3564432|dhaka|Others|0.0|rice|10.0|kg
+DONOR|103|hjgdgck|35213|rajshahi|Others|0.0|medicine|70.0|Pieces
+VICTIM|1|kljhvbkj|2315443|khulna|213564432|5|false|None|0.0|N/A|0.0|N/A
